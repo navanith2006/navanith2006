@@ -23,14 +23,9 @@ A browser-based productivity application for adding, managing, and organizing ev
 
 **Stack:** JavaScript, HTML, CSS
 
-### 💼 [Personal Portfolio](https://github.com/navanith2006/my_portfolio)
-A responsive personal portfolio website showcasing my profile and development projects.
-
-**Stack:** HTML, CSS
-
 ## Technical Skills 🛠️
 
-- **Languages:** JavaScript, HTML5, CSS3
+- **Languages:** JavaScript, Java, Python, HTML5, CSS3
 - **Web Development:** Responsive design, DOM manipulation, API integration, browser storage
 - **Tools:** Git, GitHub, Visual Studio Code
 - **Core Practices:** Semantic markup, accessibility, maintainable UI code
