@@ -36,7 +36,7 @@ A responsive personal portfolio website showcasing my profile and development pr
 
 ## GitHub Overview
 
-![GitHub Stats](https://github.com/navanith2006/weather-app)
+![Navanith's GitHub stats](https://github-stats.vercel.app/api?username=navanith2006&show_icons=true&theme=tokyonight)
 
 ## Contact
 
