@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Navanith Bokre
 
-<!--
-**navanith2006/navanith2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Front-end developer building responsive, user-focused web applications with JavaScript, HTML, and CSS.**
 
-Here are some ideas to get you started:
+I enjoy turning ideas into practical browser experiences, with a focus on clean interfaces, responsive layouts, accessibility, and maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### [Skyflow Weather](https://github.com/navanith2006/weather-app)
+A responsive live-weather application with city search, geolocation, unit conversion, saved search history, and a five-day forecast.
+
+**Stack:** JavaScript, HTML, CSS, OpenWeatherMap API
+
+### [Todo List](https://github.com/navanith2006/todo_list_website)
+A browser-based productivity application for adding, managing, and organizing everyday tasks.
+
+**Stack:** JavaScript, HTML, CSS
+
+### [Personal Portfolio](https://github.com/navanith2006/my_portfolio)
+A responsive personal portfolio website showcasing my profile and development projects.
+
+**Stack:** HTML, CSS
+
+## Technical Skills
+
+- **Languages:** JavaScript, HTML5, CSS3
+- **Web Development:** Responsive design, DOM manipulation, API integration, browser storage
+- **Tools:** Git, GitHub, Visual Studio Code
+- **Core Practices:** Semantic markup, accessibility, maintainable UI code
+
+## Currently Improving
+
+- Writing cleaner, more modular JavaScript
+- Building stronger responsive layouts
+- Learning modern development workflows and deeper API integration
+
+## GitHub Overview
+
+![GitHub Stats](https://github.com/navanith2006/weather-app)
+
+## Contact
+
+- **GitHub:** [github.com/navanith2006](https://github.com/navanith2006)
+- **Portfolio:** [View Project](https://navanith2006.github.io/my_portfolio/myportfolio.html)
