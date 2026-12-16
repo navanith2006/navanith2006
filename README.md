@@ -6,10 +6,11 @@ I enjoy turning ideas into practical browser experiences, with a focus on clean 
 
 ## About Me 🙋‍♂️
 
-- 🎓 Aspiring front-end developer focused on building practical, accessible web experiences
-- 💻 Enjoy creating responsive interfaces and solving real-world problems with code
-- 🌱 Always learning, experimenting, and improving my JavaScript and design skills
-- 🤝 Interested in collaborating on projects that make the web more useful and user-friendly
+- 🎓 Front-end developer focused on building practical, accessible web experiences
+- 💻 Develop responsive web applications with JavaScript, HTML, CSS, and browser APIs
+- 📈 Expand my skills through Python and Flask projects, including machine-learning applications
+- 🌱 Continuously improving UI design, clean code, testing, and modern development workflows
+- 🤝 Open to collaborating on useful, user-focused projects
 
 ## Featured Projects 🚀
 
