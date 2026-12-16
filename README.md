@@ -14,15 +14,15 @@ I enjoy turning ideas into practical browser experiences, with a focus on clean 
 
 ## Featured Projects 🚀
 
+### 📈 [Mart Sales Forecasting](https://github.com/navanith2006/mart-sales-forecasting)
+A Flask machine-learning application for predicting item outlet sales, with CSV uploads, dataset previews, model training, visualisation, and sales prediction.
+
+**Stack:** Python, Flask, Pandas, NumPy, Scikit-learn, HTML, CSS
+
 ### 🌦️ [Skyflow Weather](https://github.com/navanith2006/weather-app)
 A responsive live-weather application with city search, geolocation, unit conversion, saved search history, and a five-day forecast.
 
 **Stack:** JavaScript, HTML, CSS, OpenWeatherMap API
-
-### ✅ [Todo List](https://github.com/navanith2006/todo_list_website)
-A browser-based productivity application for adding, managing, and organizing everyday tasks.
-
-**Stack:** JavaScript, HTML, CSS
 
 ## Technical Skills 🛠️
 
